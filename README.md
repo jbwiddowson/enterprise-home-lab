@@ -68,7 +68,7 @@ and penetration testing.
 | Phase | Description | Status |
 |---|---|---|
 | 01 | Linux Server Hardening & Security Monitoring | Completed with open findings |
-| 02 | Storage Architecture, Backup & Recovery | Planned |
+| 02 | Storage Architecture, Backup & Recovery | Completed |
 | 03 | Python Security Automation & Event Correlation | Planned |
 | 04 | Virtualization & Network Isolation | Planned |
 | 05 | Enterprise SOC Infrastructure | Planned |
