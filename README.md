@@ -24,7 +24,7 @@ and penetration testing.
 
 # Lab Architecture
 
-![Network Diagram](00-Documentation/Network-Diagram.png)
+![Network Diagram](Network-Diagram.png)
 
 ---
 
