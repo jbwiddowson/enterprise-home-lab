@@ -1,0 +1,6 @@
+# Sanitized example; replace unused_interface with the verified Netplan ID.
+network:
+  version: 2
+  ethernets:
+    unused_interface:
+      optional: true
