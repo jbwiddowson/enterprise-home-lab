@@ -37,63 +37,79 @@ and penetration testing.
 
 ---
 
-# Technologies Used
+# Infrastructure
 
-## Infrastructure
+### Deployed
+- Physical Server — Project Delorean
+- Ubuntu Server
+- Logical Volume Manager (LVM)
+- SSH Remote Administration
 
-- Proxmox VE
+### Planned
+- KVM/QEMU Virtualization
 - Windows Server
 - Windows 11
-- Ubuntu Server
+- Additional Ubuntu Virtual Machines
 - Kali Linux
 
-## Security
+### Deployed
+- UFW — Host Firewall
+- OpenSSH — Secure Remote Administration
+- Lynis — Security Auditing
+- Auditd — System Activity Monitoring
+- AIDE — File Integrity Monitoring
+- AppArmor — Mandatory Access Control
 
+### Planned
 - Splunk Enterprise
 - Security Onion
 - Sysmon
-- pfSense
 - Wireshark
 - OpenVAS
+- Virtual Firewall and Network Segmentation
 
 ---
 
 # Build Phases
 
-| Phase | Description |
-|---|---|
-| 01 | Physical Server Setup |
-| 02 | Proxmox Deployment |
-| 03 | Virtual Networking |
-| 04 | Active Directory |
-| 05 | DNS & DHCP |
-| 06 | Firewall Security |
-| 07 | Splunk SIEM |
-| 08 | Security Onion |
-| 09 | Endpoint Security |
-| 10 | Attack Simulation |
-| 11 | Incident Response |
-| 12 | Vulnerability Management |
+| Phase | Description | Status |
+|---|---|---|
+| 01 | Linux Server Hardening & Security Monitoring | Completed with open findings |
+| 02 | Storage Architecture, Backup & Recovery | Planned |
+| 03 | Python Security Automation & Event Correlation | Planned |
+| 04 | Virtualization & Network Isolation | Planned |
+| 05 | Enterprise SOC Infrastructure | Planned |
+| 06 | MCP & AI-Assisted Security Investigations | Planned |
+| 07 | Infrastructure Automation & Orchestration | Planned |
 
 ---
 
 # Skills Demonstrated
 
-- Virtualization
-- Windows Server Administration
-- Active Directory
-- Networking
-- SIEM Configuration
-- Threat Detection
-- Log Analysis
-- Incident Response
-- Vulnerability Management
+- Linux System Administration
+- System Hardening
+- Network Security
+- Identity and Access Management
+- Vulnerability and Patch Management
+- File Integrity Monitoring
+- Security Auditing
+- Log Analysis and Event Correlation
+- Root Cause Analysis
+- Software Defect Remediation
+- Change Management
+- Technical Documentation
 
 ---
 
 # Future Improvements
 
-- Microsoft Sentinel integration
-- Azure Hybrid Identity
-- SOAR automation
-- Additional detection engineering
+- Active Directory and Windows Endpoint Deployment
+- Centralized SIEM Monitoring
+- Automated Threat Detection and Incident Investigation
+- Python-Based Security Event Correlation
+- AI-Assisted Security Analysis
+- Model Context Protocol (MCP) Integration
+- Security Orchestration, Automation and Response (SOAR)
+- Microsoft Sentinel Integration
+- Microsoft Entra ID Hybrid Identity
+- Advanced Detection Engineering
