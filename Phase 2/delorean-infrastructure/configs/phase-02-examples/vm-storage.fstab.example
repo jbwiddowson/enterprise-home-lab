@@ -1,0 +1,2 @@
+# Reference only: replace <VM_STORAGE_UUID> with actual filesystem UUID.
+UUID=<VM_STORAGE_UUID> /srv/delorean/vms ext4 defaults,nodev,nosuid 0 2

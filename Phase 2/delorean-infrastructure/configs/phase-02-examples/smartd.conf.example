@@ -1,0 +1,2 @@
+# Observed package default; not a tested email notification pipeline.
+DEVICESCAN -d removable -n standby -m root -M exec /usr/share/smartmontools/smartd-runner
