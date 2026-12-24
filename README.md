@@ -28,15 +28,6 @@ and penetration testing.
 
 ---
 
-# Hardware
-
-- Rack-mounted server
-- Managed switch
-- Dedicated storage
-- Virtualization host
-
----
-
 # Infrastructure
 
 ### Deployed
