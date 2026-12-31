@@ -69,7 +69,7 @@ and penetration testing.
 |---|---|---|
 | 01 | Linux Server Hardening & Security Monitoring | Completed with open findings |
 | 02 | Storage Architecture, Backup & Recovery | Completed |
-| 03 | Python Security Automation & Event Correlation | Planned |
+| 03 | Python Security Automation & Event Correlation | Complete with fixed baseline |
 | 04 | Virtualization & Network Isolation | Planned |
 | 05 | Enterprise SOC Infrastructure | Planned |
 | 06 | MCP & AI-Assisted Security Investigations | Planned |
@@ -91,6 +91,7 @@ and penetration testing.
 - Software Defect Remediation
 - Change Management
 - Technical Documentation
+- Python-Based Security Event Correlation
 
 ---
 
@@ -99,7 +100,6 @@ and penetration testing.
 - Active Directory and Windows Endpoint Deployment
 - Centralized SIEM Monitoring
 - Automated Threat Detection and Incident Investigation
-- Python-Based Security Event Correlation
 - AI-Assisted Security Analysis
 - Model Context Protocol (MCP) Integration
 - Security Orchestration, Automation and Response (SOAR)
