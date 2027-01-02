@@ -35,13 +35,8 @@ and penetration testing.
 - Ubuntu Server
 - Logical Volume Manager (LVM)
 - SSH Remote Administration
-
-### Planned
 - KVM/QEMU Virtualization
-- Windows Server
-- Windows 11
 - Additional Ubuntu Virtual Machines
-- Kali Linux
 
 # Security Tools
 
@@ -52,6 +47,7 @@ and penetration testing.
 - Auditd — System Activity Monitoring
 - AIDE — File Integrity Monitoring
 - AppArmor — Mandatory Access Control
+- Virtual Firewall and Network Segmentation
 
 ### Planned
 - Splunk Enterprise
@@ -59,7 +55,6 @@ and penetration testing.
 - Sysmon
 - Wireshark
 - OpenVAS
-- Virtual Firewall and Network Segmentation
 
 ---
 
