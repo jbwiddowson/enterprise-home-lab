@@ -2,7 +2,7 @@
 
 Add reviewed, sanitized screenshots in this directory. All entries below correspond to screenshots supplied in the project conversation. Original uploads are not reproduced in this public-facing template. Maintenance was intentionally omitted from numbered photos after AIDE infrastructure validation.
 
-| ID | Evidence | Suggested sanitized filename | Original chat upload |
+| ID | Evidence | Suggested sanitized filename | 
 |---|---|---|---|
 | 03-01 | Environment and security baseline | 03-01-environment-validation.png | 
 | 03-02 | Python virtual environment | 03-02-python-environment.png | 
